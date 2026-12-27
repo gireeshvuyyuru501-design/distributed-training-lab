@@ -1,0 +1,101 @@
+{
+  "metrics": [
+    [
+      "Training rows",
+      "240",
+      "Synthetic regression"
+    ],
+    [
+      "Configurations",
+      "5",
+      "Synchronous gradient reduction"
+    ],
+    [
+      "Final MSE",
+      "0.040",
+      "Same objective across worker counts"
+    ],
+    [
+      "Best modeled speedup",
+      "3.2\u00d7",
+      "Communication cost included"
+    ]
+  ],
+  "chart": [
+    "Modeled training time (ms)",
+    "Single worker",
+    "Parallel estimate"
+  ],
+  "points": [
+    [
+      "1",
+      153.6,
+      153.6
+    ],
+    [
+      "2",
+      153.6,
+      86.4
+    ],
+    [
+      "4",
+      153.6,
+      57.6
+    ],
+    [
+      "8",
+      153.6,
+      48.0
+    ],
+    [
+      "16",
+      153.6,
+      48.00000000000001
+    ]
+  ],
+  "columns": [
+    "Workers",
+    "MSE",
+    "Modeled ms",
+    "Speedup",
+    "Slope"
+  ],
+  "rows": [
+    [
+      1,
+      0.039904,
+      153.6,
+      1.0,
+      1.9985
+    ],
+    [
+      2,
+      0.039904,
+      86.4,
+      1.78,
+      1.9985
+    ],
+    [
+      4,
+      0.039904,
+      57.6,
+      2.67,
+      1.9985
+    ],
+    [
+      8,
+      0.039904,
+      48.0,
+      3.2,
+      1.9985
+    ],
+    [
+      16,
+      0.039904,
+      48.0,
+      3.2,
+      1.9985
+    ]
+  ],
+  "note": "Sequential sharded gradient simulation, not actual distributed training, Ray or DeepSpeed. Timings are modeled."
+}
